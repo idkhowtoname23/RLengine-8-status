@@ -1,6 +1,5 @@
 # RLengine 8.0 — Status Report
 
-> **Visibility:** Private Development Status  
 > **Updated:** December 15, 2026  
 > **Release Plan:** Full Release Only (No Alpha / Beta Pre-Releases Planned)
 
